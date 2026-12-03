@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-02T06:27:28+00:00",
+ "atualizado": "2026-12-03T10:55:34+00:00",
  "fontes": [
   {
    "fonte": "Cebraspe",
-   "atualizado": "2026-12-02T06:27:28+00:00",
-   "total": 3
+   "atualizado": "2026-12-03T10:55:34+00:00",
+   "total": 4
   }
  ],
  "concursos": [
@@ -107,6 +107,50 @@
    "locais_texto": "Arcoverde/PE, Caruaru/PE, Petrolina/PE e Recife/PE",
    "prova_trecho": "Aplicação das provas objetivas e discursiva 21/3/2027 Consulta individual aos gabaritos ofici",
    "edital_url": "https://cdn.cebraspe.org.br/concursos/SEAP_PE_26/arquivos/2327822CE642EE75B289D1FEF1BD0A9FCD699F971AC65A85CA07D3786DCF7AC4.pdf",
+   "edital_descricao": "Edital nº 1 - Abertura"
+  },
+  {
+   "id": "cebraspe-dpe_rn_26_defensor",
+   "fonte": "Cebraspe",
+   "sigla": "DPE RN 26 DEFENSOR",
+   "orgao": "DPE RN 26 DEFENSOR",
+   "status": "edital",
+   "uf": "RN",
+   "categorias": [],
+   "cargos": [],
+   "vagas": 10,
+   "salario_max": 32379.22,
+   "inicio": "2026-12-15",
+   "fim": "2027-01-13",
+   "periodo_texto": "De 15/12/2026 até 13/01/2027 às 18:00, horário oficial de Brasília/DF",
+   "prova": "2027-04-04",
+   "taxa": 330.0,
+   "escolaridade": [
+    "Superior"
+   ],
+   "locais": [
+    "Natal/RN"
+   ],
+   "link": "https://www.cebraspe.org.br/concursos/DPE_RN_26_DEFENSOR",
+   "editais": [
+    {
+     "descricao": "Edital nº 1 - Abertura",
+     "data": "02/12/2026 10:50",
+     "arquivo": "38FE6508788FC50DFC8352AB35FB0F0D8F64F6B5114E7A3CB3F00AEFA4C6A92F.pdf"
+    }
+   ],
+   "taxas": [
+    330.0
+   ],
+   "taxa_texto": "R$ 330,00.",
+   "escolaridade_texto": "diploma, devidamente registrado, de conclusão de curso de graduação de bacharel em Direito, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação (MEC) ; e ter comprovação de exercício de atividade jurídica pelo período mínimo de três anos, contados da colação de grau ",
+   "locais_texto": "Natal/RN",
+   "prova_trecho": "Aplicação da prova escrita objetiva 4/4/2027 Consulta individual aos gabaritos ofici",
+   "remuneracoes": [
+    32379.22
+   ],
+   "salario_min": 32379.22,
+   "edital_url": "https://cdn.cebraspe.org.br/concursos/DPE_RN_26_DEFENSOR/arquivos/38FE6508788FC50DFC8352AB35FB0F0D8F64F6B5114E7A3CB3F00AEFA4C6A92F.pdf",
    "edital_descricao": "Edital nº 1 - Abertura"
   },
   {

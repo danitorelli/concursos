@@ -212,5 +212,25 @@
   "locais_texto": "Arcoverde/PE, Caruaru/PE, Petrolina/PE e Recife/PE",
   "prova": "2027-03-07",
   "prova_trecho": "Aplicação das provas objetivas e discursiva (para o cargo de Escrivão de Polícia) 7/3/2027 (manhã) Aplicação das provas objetivas "
+ },
+ "DPE_RN_26_DEFENSOR/38FE6508788FC50DFC8352AB35FB0F0D8F64F6B5114E7A3CB3F00AEFA4C6A92F.pdf": {
+  "taxa": 330.0,
+  "taxas": [
+   330.0
+  ],
+  "taxa_texto": "R$ 330,00.",
+  "remuneracoes": [
+   32379.22
+  ],
+  "escolaridade": [
+   "Superior"
+  ],
+  "escolaridade_texto": "diploma, devidamente registrado, de conclusão de curso de graduação de bacharel em Direito, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação (MEC) ; e ter comprovação de exercício de atividade jurídica pelo período mínimo de três anos, contados da colação de grau ",
+  "locais": [
+   "Natal/RN"
+  ],
+  "locais_texto": "Natal/RN",
+  "prova": "2027-04-04",
+  "prova_trecho": "Aplicação da prova escrita objetiva 4/4/2027 Consulta individual aos gabaritos ofici"
  }
 }
