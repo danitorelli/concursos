@@ -232,5 +232,21 @@
   "locais_texto": "Natal/RN",
   "prova": "2027-04-04",
   "prova_trecho": "Aplicação da prova escrita objetiva 4/4/2027 Consulta individual aos gabaritos ofici"
+ },
+ "AGSUS_26_SNF/50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf": {
+  "taxa": null,
+  "taxas": [],
+  "taxa_texto": null,
+  "remuneracoes": [
+   2000.0,
+   3300.0,
+   7500.0
+  ],
+  "escolaridade": [],
+  "escolaridade_texto": null,
+  "locais": [],
+  "locais_texto": null,
+  "prova": null,
+  "prova_trecho": null
  }
 }

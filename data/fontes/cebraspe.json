@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T00:25:09+00:00",
+ "atualizado": "2026-12-15T05:59:10+00:00",
  "fonte": "Cebraspe",
  "debug_links": [
   {
@@ -138,11 +138,46 @@
    "edital_descricao": "Edital nº 1 - Abertura"
   },
   {
+   "id": "cebraspe-agsus_26_snf",
+   "fonte": "Cebraspe",
+   "sigla": "AGSUS 26 SNF",
+   "orgao": "AGSUS 26 SNF",
+   "status": "edital",
+   "uf": "BR",
+   "categorias": [],
+   "cargos": [],
+   "vagas": 0,
+   "salario_max": 7500.0,
+   "inicio": "",
+   "fim": "",
+   "periodo_texto": "",
+   "prova": null,
+   "taxa": null,
+   "escolaridade": [],
+   "locais": [],
+   "link": "https://www.cebraspe.org.br/concursos/AGSUS_26_SNF",
+   "editais": [
+    {
+     "descricao": "Edital nº 1 – Abertura",
+     "data": "14/12/2026 10:24",
+     "arquivo": "50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf"
+    }
+   ],
+   "remuneracoes": [
+    2000.0,
+    3300.0,
+    7500.0
+   ],
+   "salario_min": 2000.0,
+   "edital_url": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf",
+   "edital_descricao": "Edital nº 1 – Abertura"
+  },
+  {
    "id": "cebraspe-dpe_rn_26_defensor",
    "fonte": "Cebraspe",
    "sigla": "DPE RN 26 DEFENSOR",
    "orgao": "DPE RN 26 DEFENSOR",
-   "status": "edital",
+   "status": "aberto",
    "uf": "RN",
    "categorias": [],
    "cargos": [
