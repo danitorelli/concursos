@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-16T04:02:07+00:00",
+ "atualizado": "2026-12-16T19:14:46+00:00",
  "fontes": [
   {
    "fonte": "Cebraspe",
-   "atualizado": "2026-12-16T04:02:07+00:00",
-   "total": 5
+   "atualizado": "2026-12-16T19:14:46+00:00",
+   "total": 6
   }
  ],
  "concursos": [
@@ -189,6 +189,43 @@
    "salario_min": 2000.0,
    "edital_url": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf",
    "edital_descricao": "Edital nº 1 – Abertura"
+  },
+  {
+   "id": "cebraspe-ses_df_26_especialista",
+   "fonte": "Cebraspe",
+   "sigla": "SES DF 26 ESPECIALISTA",
+   "orgao": "Secretaria de Estado de Saúde do Distrito Federal",
+   "status": "edital",
+   "uf": "DF",
+   "categorias": [],
+   "cargos": [],
+   "vagas": 322,
+   "salario_max": 4191.37,
+   "inicio": "",
+   "fim": "",
+   "periodo_texto": "",
+   "prova": null,
+   "taxa": 108.0,
+   "escolaridade": [],
+   "locais": [],
+   "link": "https://www.cebraspe.org.br/concursos/SES_DF_26_ESPECIALISTA",
+   "editais": [
+    {
+     "descricao": "Edital nº 1 - Abertura",
+     "data": "16/12/2026 11:45",
+     "arquivo": "1028DFC9A6E8A024E75FC207B2CB6634243946F77D55E8BBFFC948D0BC379162.pdf"
+    }
+   ],
+   "taxas": [
+    108.0
+   ],
+   "taxa_texto": "R$ 108,00.",
+   "remuneracoes": [
+    4191.37
+   ],
+   "salario_min": 4191.37,
+   "edital_url": "https://cdn.cebraspe.org.br/concursos/SES_DF_26_ESPECIALISTA/arquivos/1028DFC9A6E8A024E75FC207B2CB6634243946F77D55E8BBFFC948D0BC379162.pdf",
+   "edital_descricao": "Edital nº 1 - Abertura"
   },
   {
    "id": "cebraspe-tj_ce_25_notarios",

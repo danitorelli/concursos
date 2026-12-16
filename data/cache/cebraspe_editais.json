@@ -248,5 +248,21 @@
   "locais_texto": null,
   "prova": null,
   "prova_trecho": null
+ },
+ "SES_DF_26_ESPECIALISTA/1028DFC9A6E8A024E75FC207B2CB6634243946F77D55E8BBFFC948D0BC379162.pdf": {
+  "taxa": 108.0,
+  "taxas": [
+   108.0
+  ],
+  "taxa_texto": "R$ 108,00.",
+  "remuneracoes": [
+   4191.37
+  ],
+  "escolaridade": [],
+  "escolaridade_texto": null,
+  "locais": [],
+  "locais_texto": null,
+  "prova": null,
+  "prova_trecho": null
  }
 }
