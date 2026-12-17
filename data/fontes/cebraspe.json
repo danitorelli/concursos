@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T19:14:46+00:00",
+ "atualizado": "2026-12-17T15:33:00+00:00",
  "fonte": "Cebraspe",
  "debug_links": [
   {
@@ -57,63 +57,6 @@
    "salario_min": 32379.22,
    "edital_url": "https://cdn.cebraspe.org.br/concursos/DPE_RN_26_DEFENSOR/arquivos/38FE6508788FC50DFC8352AB35FB0F0D8F64F6B5114E7A3CB3F00AEFA4C6A92F.pdf",
    "edital_descricao": "Edital nº 1 - Abertura"
-  },
-  {
-   "id": "cebraspe-pc_pe_26",
-   "fonte": "Cebraspe",
-   "sigla": "PC PE 26",
-   "orgao": "PC PE 26",
-   "status": "aberto",
-   "uf": "PE",
-   "categorias": [
-    "Polícia"
-   ],
-   "cargos": [
-    "Cargo 1: Agente de Polícia",
-    "Cargo 2: Delegado de Polícia",
-    "Cargo 3: Escrivão de Polícia"
-   ],
-   "vagas": 1315,
-   "salario_max": 13560.0,
-   "inicio": "2026-10-15",
-   "fim": "2026-12-16",
-   "periodo_texto": "De 15/10/2026 até 16/12/2026 às 18:00, horário oficial de Brasília/DF",
-   "prova": "2027-03-07",
-   "taxa": null,
-   "escolaridade": [],
-   "locais": [
-    "Arcoverde/PE",
-    "Caruaru/PE",
-    "Petrolina/PE",
-    "Recife/PE"
-   ],
-   "link": "https://www.cebraspe.org.br/concursos/PC_PE_26",
-   "editais": [
-    {
-     "descricao": "Edital nº 3 - Retificação dos subitens 2.2, 5.1.10, 5.1.12.1, 11.11.4.1 a 11.11.4.10 e 20.9 do Edital nº 1, bem como a inclusão das alíneas “a” a “f” no inciso IV do subitem 10.16, no referido edital",
-     "data": "11/11/2026 15:00",
-     "arquivo": "95BF4127E54CA73F44CAB3305F87A4E6480E25D7D7E1B580AC64F98E0A48824A.pdf"
-    },
-    {
-     "descricao": "Edital nº 2 – Retificação do subitem 10.2 e dos conhecimentos referentes a Noções de Direito Penal, constantes dos subitens 22.2.3.1 e 22.2.5.1, do Edital nº 1, bem como a inclusão, no referido edital, dos subitens 5.2.1.4 e 5.2.1.5",
-     "data": "21/10/2026 10:00",
-     "arquivo": "C335A790C2386E779A43F3A77EC4951ED8D2D044B99B94305A47B4777EFDA48D.pdf"
-    },
-    {
-     "descricao": "Edital nº 1 - Abertura - Atualizado conforme retificações",
-     "data": "02/10/2026 18:00",
-     "arquivo": "19E649EFD47D414D072E0EBB585FDBE3E315F1A3D8F6C94626FB29E70ECB66FB.pdf"
-    },
-    {
-     "descricao": "Edital nº 1 - Abertura",
-     "data": "02/10/2026 18:00",
-     "arquivo": "C8954198EED687EE933077C3EC25BFDB828354459F7AA3D175D6265BF6DF10C9.pdf"
-    }
-   ],
-   "locais_texto": "Arcoverde/PE, Caruaru/PE, Petrolina/PE e Recife/PE",
-   "prova_trecho": "Aplicação das provas objetivas e discursiva (para o cargo de Escrivão de Polícia) 7/3/2027 (manhã) Aplicação das provas objetivas ",
-   "edital_url": "https://cdn.cebraspe.org.br/concursos/PC_PE_26/arquivos/19E649EFD47D414D072E0EBB585FDBE3E315F1A3D8F6C94626FB29E70ECB66FB.pdf",
-   "edital_descricao": "Edital nº 1 - Abertura - Atualizado conforme retificações"
   },
   {
    "id": "cebraspe-seap_pe_26",
