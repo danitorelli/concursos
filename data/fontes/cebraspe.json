@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T15:33:00+00:00",
+ "atualizado": "2026-12-18T15:32:17+00:00",
  "fonte": "Cebraspe",
  "debug_links": [
   {
@@ -113,9 +113,9 @@
    "cargos": [],
    "vagas": 0,
    "salario_max": 7500.0,
-   "inicio": "",
-   "fim": "",
-   "periodo_texto": "",
+   "inicio": "2026-12-30",
+   "fim": "2027-01-08",
+   "periodo_texto": "De 30/12/2026 até 08/01/2027 às 18:00, horário oficial de Brasília/DF",
    "prova": null,
    "taxa": null,
    "escolaridade": [],
@@ -138,6 +138,125 @@
    "edital_descricao": "Edital nº 1 – Abertura"
   },
   {
+   "id": "cebraspe-pc_to_26_delegado",
+   "fonte": "Cebraspe",
+   "sigla": "PC TO 26 DELEGADO",
+   "orgao": "PC TO 26 DELEGADO",
+   "status": "edital",
+   "uf": "TO",
+   "categorias": [
+    "Polícia"
+   ],
+   "cargos": [],
+   "vagas": 69,
+   "salario_max": 21901.7,
+   "inicio": "2027-01-11",
+   "fim": "2027-02-01",
+   "periodo_texto": "De 11/01/2027 até 01/02/2027 às 18:00, horário oficial de Brasília/DF",
+   "prova": "2027-04-18",
+   "taxa": 320.0,
+   "escolaridade": [],
+   "locais": [],
+   "link": "https://www.cebraspe.org.br/concursos/PC_TO_26_DELEGADO",
+   "editais": [
+    {
+     "descricao": "Edital nº 1 - Abertura",
+     "data": "18/12/2026 10:00",
+     "arquivo": "20F85C2861FDA6790000B75AB78FB5EB2F52852F2C4A79DD9485CB5CF670254D.pdf"
+    }
+   ],
+   "taxas": [
+    320.0
+   ],
+   "taxa_texto": "R$ 320,00.",
+   "prova_trecho": "Aplicação das provas objetiva e discursiva 18/4/2027 Consulta individual aos gabaritos preli",
+   "remuneracoes": [
+    21901.7
+   ],
+   "salario_min": 21901.7,
+   "edital_url": "https://cdn.cebraspe.org.br/concursos/PC_TO_26_DELEGADO/arquivos/20F85C2861FDA6790000B75AB78FB5EB2F52852F2C4A79DD9485CB5CF670254D.pdf",
+   "edital_descricao": "Edital nº 1 - Abertura"
+  },
+  {
+   "id": "cebraspe-pc_to_26_oficial",
+   "fonte": "Cebraspe",
+   "sigla": "PC TO 26 OFICIAL",
+   "orgao": "PC TO 26 OFICIAL",
+   "status": "edital",
+   "uf": "TO",
+   "categorias": [
+    "Polícia"
+   ],
+   "cargos": [],
+   "vagas": 323,
+   "salario_max": 7917.97,
+   "inicio": "2027-01-11",
+   "fim": "2027-02-01",
+   "periodo_texto": "De 11/01/2027 até 01/02/2027 às 18:00, horário oficial de Brasília/DF",
+   "prova": "2027-04-25",
+   "taxa": 220.0,
+   "escolaridade": [],
+   "locais": [],
+   "link": "https://www.cebraspe.org.br/concursos/PC_TO_26_OFICIAL",
+   "editais": [
+    {
+     "descricao": "Edital nº 1 - Abertura",
+     "data": "18/12/2026 10:00",
+     "arquivo": "9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf"
+    }
+   ],
+   "taxas": [
+    220.0
+   ],
+   "taxa_texto": "R$ 220,00.",
+   "prova_trecho": "Aplicação das provas objetiva e discursiva 25/4/2027 Consulta individual aos gabaritos ofici",
+   "remuneracoes": [
+    7917.97
+   ],
+   "salario_min": 7917.97,
+   "edital_url": "https://cdn.cebraspe.org.br/concursos/PC_TO_26_OFICIAL/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf",
+   "edital_descricao": "Edital nº 1 - Abertura"
+  },
+  {
+   "id": "cebraspe-pc_to_26_perito",
+   "fonte": "Cebraspe",
+   "sigla": "PC TO 26 PERITO",
+   "orgao": "PC TO 26 PERITO",
+   "status": "edital",
+   "uf": "TO",
+   "categorias": [
+    "Polícia"
+   ],
+   "cargos": [],
+   "vagas": 60,
+   "salario_max": 17694.68,
+   "inicio": "2027-01-11",
+   "fim": "2027-02-01",
+   "periodo_texto": "De 11/01/2027 até 01/02/2027 às 18:00, horário oficial de Brasília/DF",
+   "prova": "2027-04-18",
+   "taxa": 300.0,
+   "escolaridade": [
+    "Superior"
+   ],
+   "locais": [],
+   "link": "https://www.cebraspe.org.br/concursos/PC_TO_26_PERITO",
+   "editais": [
+    {
+     "descricao": "Edital nº 1 - Abertura",
+     "data": "18/12/2026 10:00",
+     "arquivo": "6BD799F3624F0A60B59873FC1C2865080DB1E698A6038F25831F5775C44EFD89.pdf"
+    }
+   ],
+   "taxas": [
+    300.0
+   ],
+   "taxa_texto": "R$ 300,00.",
+   "escolaridade_texto": "diploma, devidamente registrado, de conclusão de curso de graduação em Medicina, fornecido por instituição de ensino superior reconhecida pelo MEC, e Carteira Nacional de Habilitação (categoria “B”). ATRIBUIÇÕES ESPECÍFICAS: atuar em exames para determinação da causa mortis e exames em pessoas vivas",
+   "prova_trecho": "Aplicação das provas objetivas e discursiva 18/4/2027 Consulta individual aos gabaritos ofici",
+   "edital_url": "https://cdn.cebraspe.org.br/concursos/PC_TO_26_PERITO/arquivos/6BD799F3624F0A60B59873FC1C2865080DB1E698A6038F25831F5775C44EFD89.pdf",
+   "edital_descricao": "Edital nº 1 - Abertura"
+  },
+  {
    "id": "cebraspe-ses_df_26_especialista",
    "fonte": "Cebraspe",
    "sigla": "SES DF 26 ESPECIALISTA",
@@ -148,9 +267,9 @@
    "cargos": [],
    "vagas": 322,
    "salario_max": 4191.37,
-   "inicio": "",
-   "fim": "",
-   "periodo_texto": "",
+   "inicio": "2027-01-18",
+   "fim": "2027-03-09",
+   "periodo_texto": "De 18/01/2027 até 09/03/2027 às 18:00, horário oficial de Brasília/DF",
    "prova": null,
    "taxa": 108.0,
    "escolaridade": [],

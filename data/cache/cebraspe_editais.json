@@ -264,5 +264,53 @@
   "locais_texto": null,
   "prova": null,
   "prova_trecho": null
+ },
+ "PC_TO_26_DELEGADO/20F85C2861FDA6790000B75AB78FB5EB2F52852F2C4A79DD9485CB5CF670254D.pdf": {
+  "taxa": 320.0,
+  "taxas": [
+   320.0
+  ],
+  "taxa_texto": "R$ 320,00.",
+  "remuneracoes": [
+   21901.7
+  ],
+  "escolaridade": [],
+  "escolaridade_texto": null,
+  "locais": [],
+  "locais_texto": null,
+  "prova": "2027-04-18",
+  "prova_trecho": "Aplicação das provas objetiva e discursiva 18/4/2027 Consulta individual aos gabaritos preli"
+ },
+ "PC_TO_26_OFICIAL/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf": {
+  "taxa": 220.0,
+  "taxas": [
+   220.0
+  ],
+  "taxa_texto": "R$ 220,00.",
+  "remuneracoes": [
+   7917.97
+  ],
+  "escolaridade": [],
+  "escolaridade_texto": null,
+  "locais": [],
+  "locais_texto": null,
+  "prova": "2027-04-25",
+  "prova_trecho": "Aplicação das provas objetiva e discursiva 25/4/2027 Consulta individual aos gabaritos ofici"
+ },
+ "PC_TO_26_PERITO/6BD799F3624F0A60B59873FC1C2865080DB1E698A6038F25831F5775C44EFD89.pdf": {
+  "taxa": 300.0,
+  "taxas": [
+   300.0
+  ],
+  "taxa_texto": "R$ 300,00.",
+  "remuneracoes": [],
+  "escolaridade": [
+   "Superior"
+  ],
+  "escolaridade_texto": "diploma, devidamente registrado, de conclusão de curso de graduação em Medicina, fornecido por instituição de ensino superior reconhecida pelo MEC, e Carteira Nacional de Habilitação (categoria “B”). ATRIBUIÇÕES ESPECÍFICAS: atuar em exames para determinação da causa mortis e exames em pessoas vivas",
+  "locais": [],
+  "locais_texto": null,
+  "prova": "2027-04-18",
+  "prova_trecho": "Aplicação das provas objetivas e discursiva 18/4/2027 Consulta individual aos gabaritos ofici"
  }
 }
