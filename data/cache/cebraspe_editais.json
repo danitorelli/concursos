@@ -312,5 +312,21 @@
   "locais_texto": null,
   "prova": "2027-04-18",
   "prova_trecho": "Aplicação das provas objetivas e discursiva 18/4/2027 Consulta individual aos gabaritos ofici"
+ },
+ "ANPD_26/377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf": {
+  "taxa": 160.0,
+  "taxas": [
+   160.0
+  ],
+  "taxa_texto": null,
+  "remuneracoes": [],
+  "escolaridade": [
+   "Superior"
+  ],
+  "escolaridade_texto": "diploma, devidamente registrado, de conclusão de curso de graduação de nível superior na área de Computação, assim entendidos os cursos de bacharelado em Ciência da Computação, em Sistemas de Informação, em Engenharia de Computação e em Engenharia de Software e de licenciatura em Computação, nos ter",
+  "locais": [],
+  "locais_texto": null,
+  "prova": null,
+  "prova_trecho": null
  }
 }

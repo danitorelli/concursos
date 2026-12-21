@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-20T15:00:35+00:00",
+ "atualizado": "2026-12-21T18:31:23+00:00",
  "fontes": [
   {
    "fonte": "Cebraspe",
-   "atualizado": "2026-12-20T15:00:35+00:00",
-   "total": 8
+   "atualizado": "2026-12-21T18:31:23+00:00",
+   "total": 9
   }
  ],
  "concursos": [
@@ -132,6 +132,41 @@
    "salario_min": 32379.22,
    "edital_url": "https://cdn.cebraspe.org.br/concursos/DPE_RN_26_DEFENSOR/arquivos/38FE6508788FC50DFC8352AB35FB0F0D8F64F6B5114E7A3CB3F00AEFA4C6A92F.pdf",
    "edital_descricao": "Edital nº 1 - Abertura"
+  },
+  {
+   "id": "cebraspe-anpd_26",
+   "fonte": "Cebraspe",
+   "sigla": "ANPD_26",
+   "orgao": "ANPD 26",
+   "status": "edital",
+   "uf": "BR",
+   "categorias": [],
+   "cargos": [],
+   "vagas": 50,
+   "salario_max": 17726.42,
+   "inicio": "2026-12-28",
+   "fim": "2027-01-25",
+   "periodo_texto": "De 28/12/2026 até 25/01/2027 às 18:00, horário oficial de Brasília/DF",
+   "prova": null,
+   "taxa": 160.0,
+   "escolaridade": [
+    "Superior"
+   ],
+   "locais": [],
+   "link": "https://www.cebraspe.org.br/concursos/ANPD_26",
+   "editais": [
+    {
+     "descricao": "Edital nº 1 – Abertura",
+     "data": "21/12/2026 12:00",
+     "arquivo": "377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf"
+    }
+   ],
+   "taxas": [
+    160.0
+   ],
+   "escolaridade_texto": "diploma, devidamente registrado, de conclusão de curso de graduação de nível superior na área de Computação, assim entendidos os cursos de bacharelado em Ciência da Computação, em Sistemas de Informação, em Engenharia de Computação e em Engenharia de Software e de licenciatura em Computação, nos ter",
+   "edital_url": "https://cdn.cebraspe.org.br/concursos/ANPD_26/arquivos/377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf",
+   "edital_descricao": "Edital nº 1 – Abertura"
   },
   {
    "id": "cebraspe-pc_to_26_delegado",
