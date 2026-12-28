@@ -1,17 +1,59 @@
 {
- "atualizado": "2026-12-27T15:49:38+00:00",
+ "atualizado": "2026-12-28T19:40:19+00:00",
  "fonte": "Cebraspe",
  "debug_links": [
   {
-   "t": "Edital nº 1 - Abertura - em VLibras",
-   "h": "https://cdn.cebraspe.org.br/concursos/DPE_RN_26_DEFENSOR/arquivos/1F49A9642FFCD0466C71C3D76CE83028F28A02C8E7BF08F39E27B4223575BB14.html"
+   "t": "Edital nº 1 – Abertura – VLibras",
+   "h": "https://cdn.cebraspe.org.br/concursos/ANPD_26/arquivos/FADDE4A9EB6170A9F36B0D8CB754C2BDA4DAC115D16022CF436ACE3E681DC242.html"
   },
   {
-   "t": "Edital nº 1 - Abertura",
-   "h": "https://cdn.cebraspe.org.br/concursos/DPE_RN_26_DEFENSOR/arquivos/38FE6508788FC50DFC8352AB35FB0F0D8F64F6B5114E7A3CB3F00AEFA4C6A92F.pdf"
+   "t": "Edital nº 1 – Abertura",
+   "h": "https://cdn.cebraspe.org.br/concursos/ANPD_26/arquivos/377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf"
   }
  ],
  "concursos": [
+  {
+   "id": "cebraspe-anpd_26",
+   "fonte": "Cebraspe",
+   "sigla": "ANPD_26",
+   "orgao": "ANPD 26",
+   "status": "aberto",
+   "uf": "BR",
+   "categorias": [
+    "TI"
+   ],
+   "cargos": [
+    "CARGO 1: ESPECIALISTA EM REGULAÇÃO DE PROTEÇÃO DE DADOS – FORMAÇÃO: DADOS E REGULAÇÃO",
+    "CARGO 2: ESPECIALISTA EM REGULAÇÃO DE PROTEÇÃO DE DADOS – FORMAÇÃO: DIREITO",
+    "CARGO 3: ESPECIALISTA EM REGULAÇÃO DE PROTEÇÃO DE DADOS – FORMAÇÃO: QUALQUER FORMAÇÃO",
+    "CARGO 4: ESPECIALISTA EM REGULAÇÃO DE PROTEÇÃO DE DADOS – FORMAÇÃO: TECNOLOGIA DA INFORMAÇÃO"
+   ],
+   "vagas": 50,
+   "salario_max": 17726.42,
+   "inicio": "2026-12-28",
+   "fim": "2027-01-25",
+   "periodo_texto": "De 28/12/2026 até 25/01/2027 às 18:00, horário oficial de Brasília/DF",
+   "prova": null,
+   "taxa": 160.0,
+   "escolaridade": [
+    "Superior"
+   ],
+   "locais": [],
+   "link": "https://www.cebraspe.org.br/concursos/ANPD_26",
+   "editais": [
+    {
+     "descricao": "Edital nº 1 – Abertura",
+     "data": "21/12/2026 12:00",
+     "arquivo": "377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf"
+    }
+   ],
+   "taxas": [
+    160.0
+   ],
+   "escolaridade_texto": "diploma, devidamente registrado, de conclusão de curso de graduação de nível superior na área de Computação, assim entendidos os cursos de bacharelado em Ciência da Computação, em Sistemas de Informação, em Engenharia de Computação e em Engenharia de Software e de licenciatura em Computação, nos ter",
+   "edital_url": "https://cdn.cebraspe.org.br/concursos/ANPD_26/arquivos/377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf",
+   "edital_descricao": "Edital nº 1 – Abertura"
+  },
   {
    "id": "cebraspe-dpe_rn_26_defensor",
    "fonte": "Cebraspe",
@@ -135,48 +177,6 @@
    ],
    "salario_min": 2000.0,
    "edital_url": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf",
-   "edital_descricao": "Edital nº 1 – Abertura"
-  },
-  {
-   "id": "cebraspe-anpd_26",
-   "fonte": "Cebraspe",
-   "sigla": "ANPD_26",
-   "orgao": "ANPD 26",
-   "status": "edital",
-   "uf": "BR",
-   "categorias": [
-    "TI"
-   ],
-   "cargos": [
-    "CARGO 1: ESPECIALISTA EM REGULAÇÃO DE PROTEÇÃO DE DADOS – FORMAÇÃO: DADOS E REGULAÇÃO",
-    "CARGO 2: ESPECIALISTA EM REGULAÇÃO DE PROTEÇÃO DE DADOS – FORMAÇÃO: DIREITO",
-    "CARGO 3: ESPECIALISTA EM REGULAÇÃO DE PROTEÇÃO DE DADOS – FORMAÇÃO: QUALQUER FORMAÇÃO",
-    "CARGO 4: ESPECIALISTA EM REGULAÇÃO DE PROTEÇÃO DE DADOS – FORMAÇÃO: TECNOLOGIA DA INFORMAÇÃO"
-   ],
-   "vagas": 50,
-   "salario_max": 17726.42,
-   "inicio": "2026-12-28",
-   "fim": "2027-01-25",
-   "periodo_texto": "De 28/12/2026 até 25/01/2027 às 18:00, horário oficial de Brasília/DF",
-   "prova": null,
-   "taxa": 160.0,
-   "escolaridade": [
-    "Superior"
-   ],
-   "locais": [],
-   "link": "https://www.cebraspe.org.br/concursos/ANPD_26",
-   "editais": [
-    {
-     "descricao": "Edital nº 1 – Abertura",
-     "data": "21/12/2026 12:00",
-     "arquivo": "377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf"
-    }
-   ],
-   "taxas": [
-    160.0
-   ],
-   "escolaridade_texto": "diploma, devidamente registrado, de conclusão de curso de graduação de nível superior na área de Computação, assim entendidos os cursos de bacharelado em Ciência da Computação, em Sistemas de Informação, em Engenharia de Computação e em Engenharia de Software e de licenciatura em Computação, nos ter",
-   "edital_url": "https://cdn.cebraspe.org.br/concursos/ANPD_26/arquivos/377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf",
    "edital_descricao": "Edital nº 1 – Abertura"
   },
   {
