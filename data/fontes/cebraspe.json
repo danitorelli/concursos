@@ -1,17 +1,77 @@
 {
- "atualizado": "2026-12-29T16:54:54+00:00",
+ "atualizado": "2026-12-30T19:17:52+00:00",
  "fonte": "Cebraspe",
  "debug_links": [
   {
-   "t": "Edital nº 1 – Abertura – VLibras",
-   "h": "https://cdn.cebraspe.org.br/concursos/ANPD_26/arquivos/FADDE4A9EB6170A9F36B0D8CB754C2BDA4DAC115D16022CF436ACE3E681DC242.html"
+   "t": "Edital nº Respostas às impugnações - Em Vlibras",
+   "h": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/90F01CC9AE6F73C768D19B3992F3B0DD88435B0B0BB5558364769A5AF8FF8BD7.html"
+  },
+  {
+   "t": "Edital nº Respostas às impugnações",
+   "h": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/261DED4F3660CF0F922822AB12510BB4037C1CA35BAE4C61F1B6466D7794295F.pdf"
+  },
+  {
+   "t": "Edital nº 1 – Abertura - Em Vlibras",
+   "h": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/B780E7C8DAE4E9AB79D4CECD6EDEDF110F5167677CA22A0FE5D4F31064494ADC.html"
   },
   {
    "t": "Edital nº 1 – Abertura",
-   "h": "https://cdn.cebraspe.org.br/concursos/ANPD_26/arquivos/377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf"
+   "h": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf"
   }
  ],
  "concursos": [
+  {
+   "id": "cebraspe-agsus_26_snf",
+   "fonte": "Cebraspe",
+   "sigla": "AGSUS 26 SNF",
+   "orgao": "AGSUS 26 SNF",
+   "status": "aberto",
+   "uf": "BR",
+   "categorias": [],
+   "cargos": [
+    "Cargo 1: Assistente de Gestão",
+    "Cargo 2: Assistente Social",
+    "Cargo 3: Enfermeiro",
+    "Cargo 4: Mediador Intercultural",
+    "Cargo 5: Médico",
+    "Cargo 6: Nutricionista",
+    "Cargo 7: Psicólogo",
+    "Cargo 8: Técnico de Enfermagem",
+    "Cargo 9: Técnico de Enfermagem – Vacinação",
+    "Cargo 10: Auxiliar Administrativo",
+    "Cargo 11: Motorista"
+   ],
+   "vagas": 0,
+   "salario_max": 7500.0,
+   "inicio": "2026-12-30",
+   "fim": "2027-01-08",
+   "periodo_texto": "De 30/12/2026 até 08/01/2027 às 18:00, horário oficial de Brasília/DF",
+   "prova": null,
+   "taxa": null,
+   "escolaridade": [],
+   "locais": [],
+   "link": "https://www.cebraspe.org.br/concursos/AGSUS_26_SNF",
+   "editais": [
+    {
+     "descricao": "Edital nº Respostas às impugnações",
+     "data": "30/12/2026 11:00",
+     "arquivo": "261DED4F3660CF0F922822AB12510BB4037C1CA35BAE4C61F1B6466D7794295F.pdf"
+    },
+    {
+     "descricao": "Edital nº 1 – Abertura",
+     "data": "14/12/2026 10:24",
+     "arquivo": "50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf"
+    }
+   ],
+   "remuneracoes": [
+    2000.0,
+    3300.0,
+    7500.0
+   ],
+   "salario_min": 2000.0,
+   "edital_url": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf",
+   "edital_descricao": "Edital nº 1 – Abertura"
+  },
   {
    "id": "cebraspe-anpd_26",
    "fonte": "Cebraspe",
@@ -145,39 +205,27 @@
    "edital_descricao": "Edital nº 1 - Abertura"
   },
   {
-   "id": "cebraspe-agsus_26_snf",
+   "id": "cebraspe-dpu_26_defensor",
    "fonte": "Cebraspe",
-   "sigla": "AGSUS 26 SNF",
-   "orgao": "AGSUS 26 SNF",
+   "sigla": "DPU 26 DEFENSOR",
+   "orgao": "DPU 26 DEFENSOR",
    "status": "edital",
    "uf": "BR",
    "categorias": [],
-   "cargos": [],
+   "cargos": [
+    "Defensor Público Federal de Segunda Categoria"
+   ],
    "vagas": 0,
-   "salario_max": 7500.0,
-   "inicio": "2026-12-30",
-   "fim": "2027-01-08",
-   "periodo_texto": "De 30/12/2026 até 08/01/2027 às 18:00, horário oficial de Brasília/DF",
+   "salario_max": 0.0,
+   "inicio": "2026-12-31",
+   "fim": "2027-01-19",
+   "periodo_texto": "De 31/12/2026 até 19/01/2027 às 18:00, horário oficial de Brasília/DF",
    "prova": null,
    "taxa": null,
    "escolaridade": [],
    "locais": [],
-   "link": "https://www.cebraspe.org.br/concursos/AGSUS_26_SNF",
-   "editais": [
-    {
-     "descricao": "Edital nº 1 – Abertura",
-     "data": "14/12/2026 10:24",
-     "arquivo": "50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf"
-    }
-   ],
-   "remuneracoes": [
-    2000.0,
-    3300.0,
-    7500.0
-   ],
-   "salario_min": 2000.0,
-   "edital_url": "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf",
-   "edital_descricao": "Edital nº 1 – Abertura"
+   "link": "https://www.cebraspe.org.br/concursos/DPU_26_DEFENSOR",
+   "editais": []
   },
   {
    "id": "cebraspe-pc_to_26_delegado",

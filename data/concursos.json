@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-29T16:54:54+00:00",
+ "atualizado": "2026-12-30T19:17:52+00:00",
  "fontes": [
   {
    "fonte": "Cebraspe",
-   "atualizado": "2026-12-29T16:54:54+00:00",
-   "total": 9
+   "atualizado": "2026-12-30T19:17:52+00:00",
+   "total": 10
   }
  ],
  "concursos": [
@@ -57,10 +57,22 @@
    "fonte": "Cebraspe",
    "sigla": "AGSUS 26 SNF",
    "orgao": "AGSUS 26 SNF",
-   "status": "edital",
+   "status": "aberto",
    "uf": "BR",
    "categorias": [],
-   "cargos": [],
+   "cargos": [
+    "Cargo 1: Assistente de Gestão",
+    "Cargo 2: Assistente Social",
+    "Cargo 3: Enfermeiro",
+    "Cargo 4: Mediador Intercultural",
+    "Cargo 5: Médico",
+    "Cargo 6: Nutricionista",
+    "Cargo 7: Psicólogo",
+    "Cargo 8: Técnico de Enfermagem",
+    "Cargo 9: Técnico de Enfermagem – Vacinação",
+    "Cargo 10: Auxiliar Administrativo",
+    "Cargo 11: Motorista"
+   ],
    "vagas": 0,
    "salario_max": 7500.0,
    "inicio": "2026-12-30",
@@ -72,6 +84,11 @@
    "locais": [],
    "link": "https://www.cebraspe.org.br/concursos/AGSUS_26_SNF",
    "editais": [
+    {
+     "descricao": "Edital nº Respostas às impugnações",
+     "data": "30/12/2026 11:00",
+     "arquivo": "261DED4F3660CF0F922822AB12510BB4037C1CA35BAE4C61F1B6466D7794295F.pdf"
+    },
     {
      "descricao": "Edital nº 1 – Abertura",
      "data": "14/12/2026 10:24",
@@ -132,6 +149,29 @@
    "salario_min": 32379.22,
    "edital_url": "https://cdn.cebraspe.org.br/concursos/DPE_RN_26_DEFENSOR/arquivos/38FE6508788FC50DFC8352AB35FB0F0D8F64F6B5114E7A3CB3F00AEFA4C6A92F.pdf",
    "edital_descricao": "Edital nº 1 - Abertura"
+  },
+  {
+   "id": "cebraspe-dpu_26_defensor",
+   "fonte": "Cebraspe",
+   "sigla": "DPU 26 DEFENSOR",
+   "orgao": "DPU 26 DEFENSOR",
+   "status": "edital",
+   "uf": "BR",
+   "categorias": [],
+   "cargos": [
+    "Defensor Público Federal de Segunda Categoria"
+   ],
+   "vagas": 0,
+   "salario_max": 0.0,
+   "inicio": "2026-12-31",
+   "fim": "2027-01-19",
+   "periodo_texto": "De 31/12/2026 até 19/01/2027 às 18:00, horário oficial de Brasília/DF",
+   "prova": null,
+   "taxa": null,
+   "escolaridade": [],
+   "locais": [],
+   "link": "https://www.cebraspe.org.br/concursos/DPU_26_DEFENSOR",
+   "editais": []
   },
   {
    "id": "cebraspe-anpd_26",
