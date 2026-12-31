@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-30T19:17:52+00:00",
+ "atualizado": "2026-12-31T16:56:17+00:00",
  "fontes": [
   {
    "fonte": "Cebraspe",
-   "atualizado": "2026-12-30T19:17:52+00:00",
-   "total": 10
+   "atualizado": "2026-12-31T16:56:17+00:00",
+   "total": 16
   }
  ],
  "concursos": [
@@ -151,29 +151,6 @@
    "edital_descricao": "Edital nº 1 - Abertura"
   },
   {
-   "id": "cebraspe-dpu_26_defensor",
-   "fonte": "Cebraspe",
-   "sigla": "DPU 26 DEFENSOR",
-   "orgao": "DPU 26 DEFENSOR",
-   "status": "edital",
-   "uf": "BR",
-   "categorias": [],
-   "cargos": [
-    "Defensor Público Federal de Segunda Categoria"
-   ],
-   "vagas": 0,
-   "salario_max": 0.0,
-   "inicio": "2026-12-31",
-   "fim": "2027-01-19",
-   "periodo_texto": "De 31/12/2026 até 19/01/2027 às 18:00, horário oficial de Brasília/DF",
-   "prova": null,
-   "taxa": null,
-   "escolaridade": [],
-   "locais": [],
-   "link": "https://www.cebraspe.org.br/concursos/DPU_26_DEFENSOR",
-   "editais": []
-  },
-  {
    "id": "cebraspe-anpd_26",
    "fonte": "Cebraspe",
    "sigla": "ANPD_26",
@@ -214,6 +191,73 @@
    "escolaridade_texto": "diploma, devidamente registrado, de conclusão de curso de graduação de nível superior na área de Computação, assim entendidos os cursos de bacharelado em Ciência da Computação, em Sistemas de Informação, em Engenharia de Computação e em Engenharia de Software e de licenciatura em Computação, nos ter",
    "edital_url": "https://cdn.cebraspe.org.br/concursos/ANPD_26/arquivos/377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf",
    "edital_descricao": "Edital nº 1 – Abertura"
+  },
+  {
+   "id": "cebraspe-dpu_26_defensor",
+   "fonte": "Cebraspe",
+   "sigla": "DPU 26 DEFENSOR",
+   "orgao": "DPU 26 DEFENSOR",
+   "status": "aberto",
+   "uf": "BR",
+   "categorias": [],
+   "cargos": [
+    "Defensor Público Federal de Segunda Categoria"
+   ],
+   "vagas": 14,
+   "salario_max": 28955.25,
+   "inicio": "2026-12-31",
+   "fim": "2027-01-25",
+   "periodo_texto": "De 31/12/2026 até 25/01/2027 às 23:59, horário oficial de Brasília/DF",
+   "prova": null,
+   "taxa": null,
+   "escolaridade": [
+    "Superior"
+   ],
+   "locais": [],
+   "link": "https://www.cebraspe.org.br/concursos/DPU_26_DEFENSOR",
+   "editais": [
+    {
+     "descricao": "Edital n° 1 - Abertura",
+     "data": "30/12/2026 16:50",
+     "arquivo": "0456741281038BF66F719809F2AD061E5775853ABB1F2164A725386E863E9175.pdf"
+    }
+   ],
+   "escolaridade_texto": "diploma devidamente registrado ou documento equivalente, de conclusão de curso de nível superior de bacharelado em Direito, há pelo menos três anos completos, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação (MEC), e comprovação de três anos de prática de atividad",
+   "edital_url": "https://cdn.cebraspe.org.br/concursos/DPU_26_DEFENSOR/arquivos/0456741281038BF66F719809F2AD061E5775853ABB1F2164A725386E863E9175.pdf",
+   "edital_descricao": "Edital n° 1 - Abertura"
+  },
+  {
+   "id": "cebraspe-agu_26_enap",
+   "fonte": "Cebraspe",
+   "sigla": "AGU 26 ENAP",
+   "orgao": "AGU 26 ENAP",
+   "status": "edital",
+   "uf": "BR",
+   "categorias": [],
+   "cargos": [],
+   "vagas": 0,
+   "salario_max": 0.0,
+   "inicio": "2027-01-06",
+   "fim": "2027-01-28",
+   "periodo_texto": "De 06/01/2027 até 28/01/2027 às 18:00, horário oficial de Brasília/DF",
+   "prova": "2027-03-21",
+   "taxa": 96.0,
+   "escolaridade": [],
+   "locais": [],
+   "link": "https://www.cebraspe.org.br/concursos/AGU_26_ENAP",
+   "editais": [
+    {
+     "descricao": "Edital nº 1 - Abertura",
+     "data": "30/12/2026 18:00",
+     "arquivo": "8CCBE90C930FA3007990EA60B165969C60F8F1CB2866F5928654FEECD9F021B4.pdf"
+    }
+   ],
+   "taxas": [
+    96.0
+   ],
+   "prova_trecho": "Aplicação da prova objetiva 21/3/2027 Consulta individual aos gabaritos ofici",
+   "edital_url": "https://cdn.cebraspe.org.br/concursos/AGU_26_ENAP/arquivos/8CCBE90C930FA3007990EA60B165969C60F8F1CB2866F5928654FEECD9F021B4.pdf",
+   "edital_descricao": "Edital nº 1 - Abertura"
   },
   {
    "id": "cebraspe-pc_to_26_delegado",
@@ -370,6 +414,181 @@
    "salario_min": 4191.37,
    "edital_url": "https://cdn.cebraspe.org.br/concursos/SES_DF_26_ESPECIALISTA/arquivos/1028DFC9A6E8A024E75FC207B2CB6634243946F77D55E8BBFFC948D0BC379162.pdf",
    "edital_descricao": "Edital nº 1 - Abertura"
+  },
+  {
+   "id": "cebraspe-agu_26_advogado",
+   "fonte": "Cebraspe",
+   "sigla": "AGU 26 ADVOGADO",
+   "orgao": "AGU 26 ADVOGADO",
+   "status": "edital",
+   "uf": "BR",
+   "categorias": [],
+   "cargos": [],
+   "vagas": 50,
+   "salario_max": 27264.3,
+   "inicio": "2027-05-11",
+   "fim": "2027-06-03",
+   "periodo_texto": "De 11/05/2027 até 03/06/2027 às 18:00, horário oficial de Brasília/DF",
+   "prova": null,
+   "taxa": null,
+   "escolaridade": [
+    "Superior"
+   ],
+   "locais": [],
+   "link": "https://www.cebraspe.org.br/concursos/AGU_26_ADVOGADO",
+   "editais": [
+    {
+     "descricao": "Edital nº 1 - Abertura",
+     "data": "30/12/2026 18:00",
+     "arquivo": "95238C8423D9B140878FFF03BB288E046F950E830C129B87FAFB76D0D5B0F2EA.pdf"
+    },
+    {
+     "descricao": "Edital Matriz",
+     "data": "30/12/2026 18:00",
+     "arquivo": "2FEC450F4867CC62875E7E823DB3956472962B1EB95EE515DF326AA5C39463AA.pdf"
+    }
+   ],
+   "escolaridade_texto": "diploma, devidamente registrado, de conclusão de curso de graduação de nível superior em Direito, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação (MEC), registro na Ordem dos Advogados do Brasil (OAB) e comprovação de, no mínimo, dois anos de prática forense.",
+   "edital_url": "https://cdn.cebraspe.org.br/concursos/AGU_26_ADVOGADO/arquivos/95238C8423D9B140878FFF03BB288E046F950E830C129B87FAFB76D0D5B0F2EA.pdf",
+   "edital_descricao": "Edital nº 1 - Abertura"
+  },
+  {
+   "id": "cebraspe-agu_26_procurador_bcb",
+   "fonte": "Cebraspe",
+   "sigla": "AGU 26 PROCURADOR BCB",
+   "orgao": "AGU 26 PROCURADOR BCB",
+   "status": "edital",
+   "uf": "BR",
+   "categorias": [],
+   "cargos": [],
+   "vagas": 20,
+   "salario_max": 27264.3,
+   "inicio": "2027-05-11",
+   "fim": "2027-06-03",
+   "periodo_texto": "De 11/05/2027 até 03/06/2027 às 18:00, horário oficial de Brasília/DF",
+   "prova": null,
+   "taxa": null,
+   "escolaridade": [
+    "Superior"
+   ],
+   "locais": [],
+   "link": "https://www.cebraspe.org.br/concursos/AGU_26_PROCURADOR_BCB",
+   "editais": [
+    {
+     "descricao": "Edital nº 1 - Abertura",
+     "data": "30/12/2026 18:00",
+     "arquivo": "F69AA8C6139AB78DE118922401A8B0CA79A6BF223F3A3956C6F76CF75482B9A5.pdf"
+    },
+    {
+     "descricao": "Edital Matriz",
+     "data": "30/12/2026 17:59",
+     "arquivo": "2FEC450F4867CC62875E7E823DB3956472962B1EB95EE515DF326AA5C39463AA.pdf"
+    }
+   ],
+   "escolaridade_texto": "diploma, devidamente registrado, de conclusão de curso de graduação de nível superior em Direito, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação (MEC), registro na Ordem dos Advogados do Brasil (OAB) e comprovação de, no mínimo, dois anos de prática forense.",
+   "edital_url": "https://cdn.cebraspe.org.br/concursos/AGU_26_PROCURADOR_BCB/arquivos/F69AA8C6139AB78DE118922401A8B0CA79A6BF223F3A3956C6F76CF75482B9A5.pdf",
+   "edital_descricao": "Edital nº 1 - Abertura"
+  },
+  {
+   "id": "cebraspe-agu_26_procurador_fazenda",
+   "fonte": "Cebraspe",
+   "sigla": "AGU 26 PROCURADOR FAZENDA",
+   "orgao": "AGU PROCURADOR FAZENDA",
+   "status": "edital",
+   "uf": "BR",
+   "categorias": [],
+   "cargos": [],
+   "vagas": 50,
+   "salario_max": 27264.3,
+   "inicio": "2027-05-11",
+   "fim": "2027-06-03",
+   "periodo_texto": "De 11/05/2027 até 03/06/2027 às 18:00, horário oficial de Brasília/DF",
+   "prova": null,
+   "taxa": null,
+   "escolaridade": [
+    "Superior"
+   ],
+   "locais": [],
+   "link": "https://www.cebraspe.org.br/concursos/AGU_26_PROCURADOR_FAZENDA",
+   "editais": [
+    {
+     "descricao": "Edital nº 1 - Abertura",
+     "data": "30/12/2026 18:00",
+     "arquivo": "7157CE3021A28C1EA7FA000379F9C6829CD22DCA06C1DCB57FC1BCDD37DA52B8.pdf"
+    },
+    {
+     "descricao": "Edital Matriz",
+     "data": "30/12/2026 17:59",
+     "arquivo": "2FEC450F4867CC62875E7E823DB3956472962B1EB95EE515DF326AA5C39463AA.pdf"
+    }
+   ],
+   "escolaridade_texto": "diploma, devidamente registrado, de conclusão de curso de graduação de nível superior em Direito, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação (MEC), registro na Ordem dos Advogados do Brasil (OAB) e comprovação de, no mínimo, dois anos de prática forense.",
+   "edital_url": "https://cdn.cebraspe.org.br/concursos/AGU_26_PROCURADOR_FAZENDA/arquivos/7157CE3021A28C1EA7FA000379F9C6829CD22DCA06C1DCB57FC1BCDD37DA52B8.pdf",
+   "edital_descricao": "Edital nº 1 - Abertura"
+  },
+  {
+   "id": "cebraspe-agu_26_procurador_federal",
+   "fonte": "Cebraspe",
+   "sigla": "AGU 26 PROCURADOR FEDERAL",
+   "orgao": "AGU 26 PROCURADOR FEDERAL",
+   "status": "edital",
+   "uf": "BR",
+   "categorias": [],
+   "cargos": [],
+   "vagas": 50,
+   "salario_max": 27264.3,
+   "inicio": "2027-05-11",
+   "fim": "2027-06-03",
+   "periodo_texto": "De 11/05/2027 até 03/06/2027 às 18:00, horário oficial de Brasília/DF",
+   "prova": null,
+   "taxa": null,
+   "escolaridade": [
+    "Superior"
+   ],
+   "locais": [],
+   "link": "https://www.cebraspe.org.br/concursos/AGU_26_PROCURADOR_FEDERAL",
+   "editais": [
+    {
+     "descricao": "Edital nº 1 - Abertura",
+     "data": "30/12/2026 18:00",
+     "arquivo": "A353CC8D52C6E0181C5038427CDCEF588587FEC56811FC5B100E8F282EA82316.pdf"
+    },
+    {
+     "descricao": "Edital Matriz",
+     "data": "30/12/2026 18:00",
+     "arquivo": "2FEC450F4867CC62875E7E823DB3956472962B1EB95EE515DF326AA5C39463AA.pdf"
+    }
+   ],
+   "escolaridade_texto": "diploma, devidamente registrado, de conclusão de curso de graduação de nível superior em Direito, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação (MEC), registro na Ordem dos Advogados do Brasil (OAB) e comprovação de, no mínimo, dois anos de prática forense.",
+   "edital_url": "https://cdn.cebraspe.org.br/concursos/AGU_26_PROCURADOR_FEDERAL/arquivos/A353CC8D52C6E0181C5038427CDCEF588587FEC56811FC5B100E8F282EA82316.pdf",
+   "edital_descricao": "Edital nº 1 - Abertura"
+  },
+  {
+   "id": "cebraspe-agu_26",
+   "fonte": "Cebraspe",
+   "sigla": "AGU 26",
+   "orgao": "AGU 26",
+   "status": "edital",
+   "uf": "BR",
+   "categorias": [],
+   "cargos": [],
+   "vagas": 0,
+   "salario_max": 0.0,
+   "inicio": "",
+   "fim": "",
+   "periodo_texto": "",
+   "prova": null,
+   "taxa": null,
+   "escolaridade": [],
+   "locais": [],
+   "link": "https://www.cebraspe.org.br/concursos/AGU_26",
+   "editais": [
+    {
+     "descricao": "Edital Matriz",
+     "data": "30/12/2026 18:00",
+     "arquivo": "2FEC450F4867CC62875E7E823DB3956472962B1EB95EE515DF326AA5C39463AA.pdf"
+    }
+   ]
   },
   {
    "id": "cebraspe-tj_ce_25_notarios",

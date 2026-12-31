@@ -328,5 +328,89 @@
   "locais_texto": null,
   "prova": null,
   "prova_trecho": null
+ },
+ "DPU_26_DEFENSOR/0456741281038BF66F719809F2AD061E5775853ABB1F2164A725386E863E9175.pdf": {
+  "taxa": null,
+  "taxas": [],
+  "taxa_texto": null,
+  "remuneracoes": [],
+  "escolaridade": [
+   "Superior"
+  ],
+  "escolaridade_texto": "diploma devidamente registrado ou documento equivalente, de conclusão de curso de nível superior de bacharelado em Direito, há pelo menos três anos completos, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação (MEC), e comprovação de três anos de prática de atividad",
+  "locais": [],
+  "locais_texto": null,
+  "prova": null,
+  "prova_trecho": null
+ },
+ "AGU_26_ADVOGADO/95238C8423D9B140878FFF03BB288E046F950E830C129B87FAFB76D0D5B0F2EA.pdf": {
+  "taxa": null,
+  "taxas": [],
+  "taxa_texto": null,
+  "remuneracoes": [],
+  "escolaridade": [
+   "Superior"
+  ],
+  "escolaridade_texto": "diploma, devidamente registrado, de conclusão de curso de graduação de nível superior em Direito, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação (MEC), registro na Ordem dos Advogados do Brasil (OAB) e comprovação de, no mínimo, dois anos de prática forense.",
+  "locais": [],
+  "locais_texto": null,
+  "prova": null,
+  "prova_trecho": null
+ },
+ "AGU_26_ENAP/8CCBE90C930FA3007990EA60B165969C60F8F1CB2866F5928654FEECD9F021B4.pdf": {
+  "taxa": 96.0,
+  "taxas": [
+   96.0
+  ],
+  "taxa_texto": null,
+  "remuneracoes": [],
+  "escolaridade": [],
+  "escolaridade_texto": null,
+  "locais": [],
+  "locais_texto": null,
+  "prova": "2027-03-21",
+  "prova_trecho": "Aplicação da prova objetiva 21/3/2027 Consulta individual aos gabaritos ofici"
+ },
+ "AGU_26_PROCURADOR_BCB/F69AA8C6139AB78DE118922401A8B0CA79A6BF223F3A3956C6F76CF75482B9A5.pdf": {
+  "taxa": null,
+  "taxas": [],
+  "taxa_texto": null,
+  "remuneracoes": [],
+  "escolaridade": [
+   "Superior"
+  ],
+  "escolaridade_texto": "diploma, devidamente registrado, de conclusão de curso de graduação de nível superior em Direito, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação (MEC), registro na Ordem dos Advogados do Brasil (OAB) e comprovação de, no mínimo, dois anos de prática forense.",
+  "locais": [],
+  "locais_texto": null,
+  "prova": null,
+  "prova_trecho": null
+ },
+ "AGU_26_PROCURADOR_FAZENDA/7157CE3021A28C1EA7FA000379F9C6829CD22DCA06C1DCB57FC1BCDD37DA52B8.pdf": {
+  "taxa": null,
+  "taxas": [],
+  "taxa_texto": null,
+  "remuneracoes": [],
+  "escolaridade": [
+   "Superior"
+  ],
+  "escolaridade_texto": "diploma, devidamente registrado, de conclusão de curso de graduação de nível superior em Direito, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação (MEC), registro na Ordem dos Advogados do Brasil (OAB) e comprovação de, no mínimo, dois anos de prática forense.",
+  "locais": [],
+  "locais_texto": null,
+  "prova": null,
+  "prova_trecho": null
+ },
+ "AGU_26_PROCURADOR_FEDERAL/A353CC8D52C6E0181C5038427CDCEF588587FEC56811FC5B100E8F282EA82316.pdf": {
+  "taxa": null,
+  "taxas": [],
+  "taxa_texto": null,
+  "remuneracoes": [],
+  "escolaridade": [
+   "Superior"
+  ],
+  "escolaridade_texto": "diploma, devidamente registrado, de conclusão de curso de graduação de nível superior em Direito, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação (MEC), registro na Ordem dos Advogados do Brasil (OAB) e comprovação de, no mínimo, dois anos de prática forense.",
+  "locais": [],
+  "locais_texto": null,
+  "prova": null,
+  "prova_trecho": null
  }
 }
